@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="esp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo <html></html></title>
+    <style>
+       th{
+         background-color: rgb(243, 215, 243);
+         font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+         font-style: italic;
+         color: #a7186013;
+       }
+       .white{
+        background-color:whitesmoke;
+
+       }
+       
+       body{
+        background-color: #fff0f7b8;
+        font-family: 'Segoe UI',  sans-serif;
+        margin: 20px;
+        line-height: 1.5;
+        color: #333;
+       }
+    
+
+       article{
+        background-color: #f3e5f5;/*Fondo para la direccion*/
+        border: 1px solid #ce93d8;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+       }
+
+    </style>
+</head>
+<body>
+    <header style="background-color: #8a94df42;">
+        <h1  id="Inicio">TEMA 4 HTML</h1>
+         <nav>
+        <ul>
+            <li><a href="#">Tema 1:Listas</a></li>
+            <li><a href="#Tablas">Tema 2:Tablas</a></li>
+            <li><a href="#Hipervinculo">Tema 3:Hipervinculo</a></li>
+            <li><a href="#Videos">Tema 4:Videos</a></li>
+            <li><a href="Formulario html">Tema 5:Formulario Html</a></li>
+        </ul>
+    </nav>
+    
+    </header>
+    <main>
+        <article>
+            <h2>Listas</h2>
+            <section>
+                <h3>Listas ordenadas</h3>
+                <h4>Animales</h4>
+                <ol>
+                    <li>Michis</li>
+                    <li>Perritos</li>
+                    <li>Conejos</li>
+                    <li>Tortugas</li>
+                </ol>
+                <h4>Colores</h4>
+                <ol>
+                    <li>Rosa</li>
+                    <li>Rojo</li>
+                    <li>Negro</li>
+                    <li>Blanco</li>
+                </ol>
+            </section>
+            <section>
+                <h3>Listas no ordenadas</h3>
+                <h4>Frutas</h4>
+                <ul style="list-style-type:square">
+                    <li>Fresa🍓</li>
+                    <li>Manzana🍎</li>
+                    <li>Cereza🍒</li>
+                    <li>Mango🥭</li>
+                </ul>
+                <h4>Países</h4>
+                <ul style="list-style-type: georgian;">
+                    <li>México</li>
+                    <li>Japón</li>
+                    <li>Corea</li>
+                    <li>Colombia</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Listas de definición o inscripción</h3>
+                <dl>
+                    <dt>Aries</dt>
+                    <em><dd>Uno de los doce signos del horoscópo.</dd></em>
+                    <dt>Dona</dt>
+                    <em><dd>Uno de mis bocadillos favoritos.</dd></em>
+                    <dt>Oracle</dt>
+                    <em><dd>Es una corporación multinacional de tecnología.</dd></em>
+                </dl>
+            </section>
+        </article>
+        <article id="Tablas">
+            <h2>Tablas</h2>
+            <section>
+                <table border="1px" style="background-color: rgb(247, 209, 222); border-color: rgb(173, 17, 114); width: 50%; border-style: hidden;">
+                    <caption>Tabla de Puntaje</caption>
+                    <tr><th>Nombre</th><th>Apellido</th><th>Puntaje</th></tr>
+                    <tr><td>Luis</td><td>Ruiz</td><td class="white">90</td></tr>
+                    <tr><td>Ana</td><td>Bueno</td><td class="white">98</td></tr>
+                    <tr><td>Pablo</td><td>Rocha</td><td class="white">85</td></tr>
+                    <tr><td>Diana</td><td>Campos</td><td class="white">69</td></tr>
+                    
+
+                </table>
+<hr>
+<br>
+ <h2>Tablas con propiedades</h2>
+ <h3>Tabla usando  colspan</h3>
+<table border="1px"; style="width: 50%; border:1px solid; margin: auto;">
+      <caption>Ejemplo de Colspan</caption>
+<tr>
+<th>Nombre </th>
+<th colspan="2">No. móvil </th>
+</tr>
+<tr>
+    <td>Omar Montoya</td>
+    <td>55123456</td>
+    <td>5564321</td>
+    </tr>
+</table>
+<hr>
+<h3>Tabla con rowspan</h3>
+<table border="1px" style="width: 50%; margin: auto; border: 1px solid;">
+      <caption>Ejemplo de rowspan</caption>
+<tr><th>Nombre</th><td>Omar Montoya</td></tr>
+<tr><th rowspan="2">No. móvil</th><td>55123456</td></tr>
+<tr><td>55654321</td></tr>
+</table>
+
+
+            </section>
+        </article>
+        <article id="Hipervinculo">
+            <h2>Hipervinculo</h2>
+            <h3>Ejemplos de enlaces, etiqueta a (anchor)</h3>
+            <ol>
+                <li><a href="https://www.instagram.com/">Click Instagram</a></li>
+                <li><a href="https://www.facebook.com/?locale=es_LA">Click Facebook</a></li>
+                <li><a href="https://www.youtube.com/">Click Youtube</a></li>
+            </ol>
+        </article>
+        <h3>Hipervinculo a otra sección de la página</h3>
+        <h4>Ejemplo de enlace a otra sección</h4>
+        <p>El siguiente enlace nos lleva al inicio de la página</p>
+        <a href="#Inicio">Click Inicio</a>
+        <section>
+            <h3>Hipervinculo en imágenes</h3>
+            <a href="https://kawaiihoshi.com/sanrio/hello-kitty/sanrio-hello-kitty-tulips-pink-wallpaper/" target="_blank"><img src="https://kawaiihoshi.com/wp-content/uploads/2022/08/sanrio-hello-kitty-tulips-wallpaper-1536x864.jpeg" width="70%"  alt="Wallpaper Hello Kitty"></a>
+        </section>
+        <section>
+            <h3>Hipervinculos a correo</h3>
+            <a href="mailto:lobolunat.keep@gmail.com" subject="Correo">Envíame un correo</a>
+        </section>
+        <section>
+            <h3>Hipervinculo a números telefónico</h3>
+            <a href="tel:+556552210">LLamar a este número</a>
+        </section>
+         <section>
+            <h3>Descarga de contenido</h3>
+           <a href="Documentos/Tartufo.pdf" download>Click de descarga</a>
+           <br>
+           <h3>Visualización de contenido</h3>
+            <a href="Documentos/Tartufo.pdf">Click de Visualización</a>
+        </section>
+        <article id="Videos">
+            <h2>Videos en página</h2>
+            <section>
+                <video src="Multimedia/268528_small.mp4"  autoplay controls  width="80%"></video>
+                    
+            </section>
+            <hr>
+            <section>
+                <video src="Multimedia/73910-549744851_small.mp4" autoplay ></video> 
+            </section>
+         </article>
+         <article>
+            <h2>Audio  en la página</h2>
+            <section>
+                <audio src="Audio/lo-fi-music-loop-sentimental-jazzy-love-473154.mp3"  autoplay controls></audio>
+            </section>
+         </article>
+         <article>
+            <h2>Etiqueta Iframe</h2>
+            <h3>Ejemplo de cómo pegar un video  de Youtube</h3>
+            <iframe  width="560" height="315" src="https://www.youtube.com/embed/oxlaAdCY4jA?si=2AkF1Duf7Vy9EW-S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen ></iframe>
+            <section>
+                <h3>Ejemplo insertar una ubicación de Google Maps</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30121.139785842515!2d-99.21413898468015!3d19.31962298665464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cdffe3c66001cb%3A0x89cd7d6d27230f67!2sJard%C3%ADn%20Bot%C3%A1nico%20IB-UNAM!5e0!3m2!1ses-419!2smx!4v1769627622635!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </section>
+            <section>
+                <h2>Ejemplo de cómo utilizar el insertar página con elementos multimedia</h2>
+                <h3>Spotify</h3>
+               <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3QVe9gr87GYcRXAkVpPVYl?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <hr>
+                <h3>Tik Tok</h3>
+                <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@sunniimy/video/7447158487173319969" data-video-id="7447158487173319969" style="max-width: 605px;min-width: 325px;" > <section> <a target="_blank" title="@sunniimy" href="https://www.tiktok.com/@sunniimy?refer=embed">@sunniimy</a> 🦢🎀🩰 <a title="fyp" target="_blank" href="https://www.tiktok.com/tag/fyp?refer=embed">#fyp</a> <a title="girls" target="_blank" href="https://www.tiktok.com/tag/girls?refer=embed">#girls</a> <a title="cutevibes" target="_blank" href="https://www.tiktok.com/tag/cutevibes?refer=embed">#cutevibes</a> <a title="vibes" target="_blank" href="https://www.tiktok.com/tag/vibes?refer=embed">#vibes</a> <a title="aesthetics" target="_blank" href="https://www.tiktok.com/tag/aesthetics?refer=embed">#aesthetics</a> <a title="aestheticvibes" target="_blank" href="https://www.tiktok.com/tag/aestheticvibes?refer=embed">#aestheticvibes</a> <a title="cute" target="_blank" href="https://www.tiktok.com/tag/cute?refer=embed">#cute</a> <a title="dollette" target="_blank" href="https://www.tiktok.com/tag/dollette?refer=embed">#dollette</a> <a title="dollete" target="_blank" href="https://www.tiktok.com/tag/dollete?refer=embed">#dollete</a> <a title="cutepink" target="_blank" href="https://www.tiktok.com/tag/cutepink?refer=embed">#cutepink</a> <a title="pink" target="_blank" href="https://www.tiktok.com/tag/pink?refer=embed">#pink</a> <a title="rosita" target="_blank" href="https://www.tiktok.com/tag/rosita?refer=embed">#rosita</a> <a title="rosapastel" target="_blank" href="https://www.tiktok.com/tag/rosapastel?refer=embed">#rosapastel</a> <a title="💗" target="_blank" href="https://www.tiktok.com/tag/%F0%9F%92%97?refer=embed">#💗</a> <a title="🌷" target="_blank" href="https://www.tiktok.com/tag/%F0%9F%8C%B7?refer=embed">#🌷</a> <a title="🍥" target="_blank" href="https://www.tiktok.com/tag/%F0%9F%8D%A5?refer=embed">#🍥</a> <a target="_blank" title="♬ original sound - ₊˚ ⊹ ♡" href="https://www.tiktok.com/music/original-sound-7317388896337152801?refer=embed">♬ original sound - ₊˚ ⊹ ♡</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
+            </section>
+         </article>
+        
+
+
+    </main>
+</body>
+</html>

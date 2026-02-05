@@ -1,0 +1,122 @@
+header{
+    background-color: black;
+    padding: 1px;
+}
+
+h1,h2,h3{ color: gray;
+
+}
+p strong { color: brown;
+
+}
+
+#tamaño{
+    font-size: 30px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+    color: red;
+}
+
+.fuente{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    padding: 20px;
+}
+
+nav{
+    background-color: aquamarine;
+    padding: 10px;
+    margin: 20px;
+    text-align: center;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+section{
+background-color: blueviolet;
+padding: 20px;
+margin: 20px;
+width: 70%;
+text-align: center;
+}
+
+aside{
+    background-color: palevioletred;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    width: 20%;
+}
+article{
+    display: flex;
+}
+
+footer{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+    
+}
+
+
+
+
+input{
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+
+nav ul li a{
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+    font-size: 40px;
+}
+/*Pseudo clases: el a representa en linea
+el h1 y nav representan de bloque*/
+a:link{
+    color: rgb(127, 255, 176);
+}
+
+a:visited{
+    color: blue;
+    font-weight: bold;
+}
+
+a:hover{
+    background-color: rgb(245, 245, 20);
+    padding: 2px;
+}
+
+h1:hover,nav:hover{
+    background-color: azure;
+    border: 2px solid black;
+    font-size: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+a:active{/*esta es cuando se hace click*/
+    border: 2px solid orange;
+    padding: 2px;
+}
+
+input[type="submit"]:focus {/*Para que cambie el color enviar*/
+    border: 5px solid orchid;
+    box-shadow: 10px 10px 10px black;
+    color:plum;
+    width: 100px;
+}
+
+input:focus {
+    border: 5px solid orchid;
+    box-shadow: 10px 10px 10px black;
+    color:plum;
+    width: 100px;
+}
